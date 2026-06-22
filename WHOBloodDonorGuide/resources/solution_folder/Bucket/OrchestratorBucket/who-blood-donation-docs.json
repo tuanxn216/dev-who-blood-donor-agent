@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "who-blood-donation-docs",
+    "kind": "bucket",
+    "type": "orchestratorBucket",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Orchestrator",
+      "name": "who-blood-donation-docs",
+      "description": "WHO blood donation guideline PDFs (donor selection, counselling, phlebotomy)",
+      "tags": []
+    },
+    "locks": [],
+    "key": "6ec32dc3-8c33-4e2e-b86b-fc0321c15e86",
+    "files": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$resourceType": "context",
+  "id": "72be099c-8590-47e8-abc7-f99d134b3660",
+  "referenceKey": null,
+  "name": "WHOBloodDonation",
+  "description": "WHO blood donation guidelines: donor selection (2012), donor counselling (2014), phlebotomy best practices (2010).",
+  "contextType": "index",
+  "folderPath": "WHO Blood Donation",
+  "indexName": "WHO Blood Donation",
+  "settings": {
+    "retrievalMode": "semantic",
+    "query": {
+      "variant": "dynamic",
+      "description": "Query for retrieving relevant WHO blood donation guidance"
+    },
+    "folderPathPrefix": {
+      "variant": "static"
+    },
+    "fileExtension": {
+      "value": "pdf"
+    },
+    "threshold": 0,
+    "resultCount": 5
+  }
+}

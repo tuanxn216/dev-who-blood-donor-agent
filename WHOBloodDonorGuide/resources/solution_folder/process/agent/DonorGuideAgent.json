@@ -1,0 +1,38 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "DonorGuideAgent",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "caf4d663-c986-494b-8d7e-4f5edcd0456c",
+    "dependencies": [
+      {
+        "kind": "package",
+        "name": "DonorGuideAgent"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "name": "DonorGuideAgent",
+      "package": {
+        "key": "d2c4e0d2-6a4d-4ca5-95ff-2247d14fb4ec"
+      },
+      "packageName": "WHOBloodDonorGuide.agent.DonorGuideAgent",
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180
+    },
+    "locks": [],
+    "key": "c0b0c9a5-6d43-4348-848b-b72a6ba451db",
+    "files": []
+  }
+}

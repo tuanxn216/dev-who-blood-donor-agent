@@ -1,0 +1,38 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "WHO Blood Donation",
+    "kind": "index",
+    "apiVersion": "ecs.uipath.com/v2",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "kind": "Bucket",
+        "name": "who-blood-donation-docs"
+      }
+    ],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "WHO Blood Donation",
+      "description": "WHO blood donation guidelines: donor selection (2012), donor counselling (2014), phlebotomy best practices (2010)",
+      "storageBucketReference": {
+        "name": "who-blood-donation-docs",
+        "key": "6ec32dc3-8c33-4e2e-b86b-fc0321c15e86",
+        "folderKey": "671ee49e-6a9b-4762-b797-104533e328b4"
+      },
+      "fileNameGlob": "PDF",
+      "dataSourceType": "StorageBucket",
+      "includeSubfolders": true,
+      "ingestionType": "Advanced",
+      "encrypted": false
+    },
+    "locks": [],
+    "key": "111565b6-87d6-48e5-e811-08decb864b12",
+    "files": []
+  }
+}

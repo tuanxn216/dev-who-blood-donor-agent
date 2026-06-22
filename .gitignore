@@ -1,0 +1,6 @@
+# UiPath user/machine-specific state
+**/userProfile/
+**/dist/
+**/.objects/
+# Local corpus (reproduce with scripts/download-who-docs.sh)
+who-docs/*.pdf

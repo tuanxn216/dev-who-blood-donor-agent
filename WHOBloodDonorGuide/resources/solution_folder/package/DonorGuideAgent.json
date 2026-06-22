@@ -1,0 +1,22 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "DonorGuideAgent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "caf4d663-c986-494b-8d7e-4f5edcd0456c",
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "DonorGuideAgent"
+    },
+    "locks": [],
+    "key": "d2c4e0d2-6a4d-4ca5-95ff-2247d14fb4ec",
+    "files": []
+  }
+}

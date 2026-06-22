@@ -1,0 +1,12 @@
+{
+    "DocVersion": "1.0.0",
+    "StudioMinVersion": "2025.10.0",
+    "SolutionId": "90c6c0a0-c7e2-48f9-8a94-08decdd7b5b0",
+    "Projects": [
+        {
+            "Type": "Agent",
+            "ProjectRelativePath": "DonorGuideAgent/project.uiproj",
+            "Id": "caf4d663-c986-494b-8d7e-4f5edcd0456c"
+        }
+    ]
+}
